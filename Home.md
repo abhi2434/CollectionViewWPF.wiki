@@ -1,0 +1,6 @@
+If you have been working with WPF for a long time, you might have already have come across ICollectionView. It is the primary Data object for any WPF list controls (like ComboBox, ListBox, ListView, etc.) that allows flexibilities like Sorting, Filtering, Grouping, Current Record Management, etc. Thus, it ensures that all the related information like filtering, sorting, etc. is decoupled from the actual control. It has been very popular to those working with data object because of inbuilt support for all WPF List controls. So I thought I would consider describing it a bit so that people might easily plug in the same to their own solution.
+
+# What is a CollectionView?
+It is a layer that runs over the Data Objects which allow you to define rules for Sorting, Filtering, Grouping, etc. and manipulate the display of data rather than modifying the actual data objects. Therefore in other words, a CollectionView is a class which takes care of the View totally and giving us the capability to handle certain features incorporated within it.
+
+[Read more](http://www.abhisheksur.com/2010/08/woring-with-icollectionviewsource-in.html)
